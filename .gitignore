@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MyPy cache
+.mypy_cache/
+
+# IDE settings
+.vscode/
+
+# Log files
+*.log
